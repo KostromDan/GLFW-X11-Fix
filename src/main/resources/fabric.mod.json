@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "glfw_x11_fix",
+  "version": "${version}",
+  "name": "GLFW X11 Fix",
+  "description": "Fixes GLFW X11 crashes with high file descriptors on Linux using GLFW natives from LWJGL 3.3.3.",
+  "authors": ["KostromDan"],
+  "license": "MIT",
+  "environment": "client",
+  "icon": "assets/glfw_x11_fix/icon.png",
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": [
+      "=1.19",
+      "=1.19.1",
+      "=1.19.2",
+      "=1.19.3",
+      "=1.19.4",
+      "=1.20",
+      "=1.20.1"
+    ],
+    "java": ">=17"
+  }
+}
